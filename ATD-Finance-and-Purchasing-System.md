@@ -23,12 +23,12 @@ _**Admin**: Financial staff administrators for purchase request system_
 
 _**User**: Can submit & approve purchase requests_
 * **Approver**: “Yes” or “No”
-2. Click “Submit”
+2. Click “**Submit**”
 
 _To edit an existing user in the system_
 1. Click the “Edit” icon on the far right column
 * All the same fields appear in a new account form and are editable
-* User Status: “active”, “inactive”, “pending approval”
+*** User Status**: “active”, “inactive”, “pending approval”
 
 ***
 
