@@ -29,6 +29,8 @@ To edit an existing user in the system
 * All the same fields appear in a new account form and are editable
 * User Status: “active”, “inactive”, “pending approval”
 
+***
+
 ## EDIT A PURCHASE REQUEST
 _Note: A purchase request can only be edited if it has not been submitted or it has been returned. Financial administrators have privileges to edit a purchase request at any time._
 1. To edit a purchase request, start by viewing the Purchase Request details page of the purchase request you wish to edit.
@@ -61,6 +63,8 @@ _“Processing Complete” – Purchase Request goes to “Pending Invoice” st
 2. Click the tab “Finance & Purchasing” tab
 3. Select “Accounts Payable” 
 
+***
+
 ## ACCOUNTS PAYABLE
 1. Navigate to the “Home” page: https://atd.knack.com/finance-purchasing#home/
 2. Click the tab “Finance & Purchasing” tab
@@ -81,39 +85,43 @@ _Full Shipment/Payment: _
 7. Under “Item Description” you will see the related “Items” from the  “Items” table
 8. Select an item and add “Amount Due”
 9. Click “Submit to Account Payable” – Goes to “Processing | Accounts Payable” status
+
+***
+
 ## EDITING INVOICE
-1. Navigate to the “Home” page: https://atd.knack.com/finance-purchasing#home/
-2. Click the tab “Finance & Purchasing” tab
-3. Select “Accounts Payable” 
-4. Navigate to “Processing| Accounts Payable”
+1. Navigate to the “**Home**” page: [https://atd.knack.com/finance-purchasing#home/](https://atd.knack.com/finance-purchasing#home/)
+2. Click the tab “**Finance & Purchasing**” tab
+3. Select “**Accounts Payable**” 
+4. Navigate to “**_Processing| Accounts Payable_**”
 5. To view details of a purchase request, click on the “Details” icon in the left-most column of the table.
-6. Scroll to “Invoice” section 
+6. Scroll to “**Invoice**” section 
 7. Click Details icon
-8. Enter “Amount Paid” (If cell is highlighted field, this indicated that an amount it required)
+8. Enter “**Amount Paid**” (If cell is highlighted field, this indicated that an amount it required)
 _NOTE: Invoice status will automatically update once “Amount Paid” is populated_
-* Completing this action if “Final Payment” is “No”, once submitted it will go back to “Pending Invoice” and place the invoice into a “Paid” status.
+* Completing this action if “Final Payment” is “No”, once submitted it will go back to “
+” and place the invoice into a “Paid” status.
 * Completing this action if “Final Payment” is “Yes”, will put the Purchase Request into “Completed” status and place the invoice into a “Paid” status. 
-* It can be re-opened if you edit invoice and take out “Amount Paid”, status will revert back to “Processing | Accounts Payable”. 
-9. Enter “Date Submitted to CAP”
+* It can be re-opened if you edit invoice and take out “**Amount Paid**”, status will revert back to “**Processing | Accounts Payable**”. 
+9. Enter “**Date Submitted to CAP**”
 
 ## REPORTS
-1. Navigate to the “Home” page: https://atd.knack.com/finance-purchasing#home/
-2. Click the tab “Finance & Purchasing” 
-3. Select “Reporting”
+1. Navigate to the “**Home**” page: [https://atd.knack.com/finance-purchasing#home/](https://atd.knack.com/finance-purchasing#home/)
+2. Click the tab “**Finance & Purchasing**” 
+3. Select “**Reporting**”
 4. This page contains Charts and Reports of various data tracked in the ATD Finance and Administration Portal. The bottom of the page is an advanced search to look up line items from purchase requests. 
 5. Fields that are searchable are: 
-* Keyword Search: broad search field, anything type in will be searched for (i.e. text, numbers)
-* Purchase Request ID: Enter purchase request ID (ex. 2018-0045)
-* Requester: The a name of the person who created the purchase request
-* Created Date: Date in which the purchase request was created
-* Submitted Date: Date in which the purchase request was submitted for review/approval
-* Request Status: The status of the purchase request
-* Commodity: An industry code describing the requested item(s). Inventory items are also list in this field.
-* Part #: If item was associated with a part number
-* Item Description: the description used to describe the line item
-* Unit Cost: The cost of a single unit
-* Line Total: The purchase request total, the sum of all line items on the purchase request
-* Fund: The funding code used on the purchase request
-* Object: The object code used on the purchase request
-* Unit: The unit code used on the purchase request
-* Inventory? : If an inventory commodity code is selected, this field will populate with a “Yes”
+* **Keyword Searc**h: broad search field, anything type in will be searched for (i.e. text, numbers)
+* **Purchase Request ID**: Enter purchase request ID (ex. 2018-0045)
+* **Requester**: The a name of the person who created the purchase request
+* **Created Date**: Date in which the purchase request was created
+* **Submitted Date**: Date in which the purchase request was submitted for review/approval
+* **Request Status**: The status of the purchase request
+* **Commodity**: An industry code describing the requested item(s). Inventory items are also list in this field.
+* **Part #**: If item was associated with a part number
+* **Item Description**: the description used to describe the line item
+* **Unit Cost**: The cost of a single unit
+* **Line Total**: The purchase request total, the sum of all line items on the purchase request
+* **Fund**: The funding code used on the purchase request
+* **Object**: The object code used on the purchase request
+* **Unit**: The unit code used on the purchase request
+* **Inventory?** : If an inventory commodity code is selected, this field will populate with a “Yes”
