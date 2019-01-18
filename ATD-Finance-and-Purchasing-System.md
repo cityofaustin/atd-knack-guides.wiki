@@ -107,6 +107,8 @@ _NOTE: Invoice status will automatically update once “Amount Paid” is popula
 * It can be re-opened if you edit invoice and take out “**Amount Paid**”, status will revert back to “**Processing | Accounts Payable**”. 
 9. Enter “**Date Submitted to CAP**”
 
+***
+
 ## REPORTS
 1. Navigate to the “**Home**” page: [https://atd.knack.com/finance-purchasing#home/](https://atd.knack.com/finance-purchasing#home/)
 2. Click the tab “**Finance & Purchasing**” 
