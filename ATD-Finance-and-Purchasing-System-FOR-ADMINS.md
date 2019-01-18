@@ -48,16 +48,19 @@ _Note: A purchase request can only be edited if it has not been submitted or it 
 * It is filtered by statuses: “**Purchase Review**”, “**Budget Review**”, and “**Processing**”.
 4. To view details of a purchase request, click on the “**Details**” icon in the left-most column of the table.
 5. Each Status has the following decisions available:
-**Purchase Review Decision**: Select the decision that is appropriate and click “Submit”
+
+### Purchase Review Decision**: Select the decision that is appropriate and click “Submit”
 * _“Approved” – Goes to “Budget Review” status_
 * _“Returned to Requester” – email notification back to requester_
 * _“Assign to Reviewer”– email notification reviewer/approver_
 * _“Reject”– email notification back to requester_
-**Budget Review Decision**: Select the decision that is appropriate and click “Submit”
+
+**### Budget Review Decision**: Select the decision that is appropriate and click “Submit”
 * _“Approved” – Goes to “Process | Purchasing” status._
 * _“Returned to Purchase Review” – email notification back to Purchase Review_
 * _“Reject” – email notification back to requester_
-**Process Purchase Request Decision**: Select the decision that is appropriate and click “Submit”
+
+**### Process Purchase Request Decision**: Select the decision that is appropriate and click “Submit”
 * _“Re-Assign” – email notification reviewer/approver_
 * _“Processing Complete” – Purchase Request goes to “Pending Invoice” status._
 6. Each Status has a “Purchasing Comments” field available: Enter a comment if applicable
