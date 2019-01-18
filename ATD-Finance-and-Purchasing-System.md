@@ -14,14 +14,15 @@
 
 _To create a new user for the system_
 1. Click “**Create New Account**” button
-* Name: Enter First and Last Name.
-* Email: email address
-* Division: Select from the ATD divisions listed
-* User Roles: 
- _Admin: Financial staff administrators for purchase request system_
+* **Name**: Enter First and Last Name.
+* **Email**: email address
+* **Division**: Select from the ATD divisions listed
+* **User Roles**: 
+ 
+_**Admin**: Financial staff administrators for purchase request system_
 
- _User: Can submit & approve purchase requests_
-* Approver: “Yes” or “No”
+_**User**: Can submit & approve purchase requests_
+* **Approver**: “Yes” or “No”
 2. Click “Submit”
 To edit an existing user in the system
 1. Click the “Edit” icon on the far right column
@@ -29,13 +30,13 @@ To edit an existing user in the system
 * User Status: “active”, “inactive”, “pending approval”
 
 ## EDIT A PURCHASE REQUEST
-Note: A purchase request can only be edited if it has not been submitted or it has been returned. Financial administrators have privileges to edit a purchase request at any time.
+_Note: A purchase request can only be edited if it has not been submitted or it has been returned. Financial administrators have privileges to edit a purchase request at any time._
 1. To edit a purchase request, start by viewing the Purchase Request details page of the purchase request you wish to edit.
-2. Click the “Edit Purchase Request” button to edit the purchase request details.
-3. Complete any changes as needed and click “Update Purchase Request” button to save changes.
+2. Click the “**Edit Purchase Request**” button to edit the purchase request details.
+3. Complete any changes as needed and click “**Update Purchase Request**” button to save changes.
 ## MANAGE PURCHASE REQUESTS
-1. Navigate to the “Home” page: https://atd.knack.com/finance-purchasing#home/
-2. Click the tab “Finance & Purchasing” tab
+1. Navigate to the “**Home**” page: [https://atd.knack.com/finance-purchasing#home/](https://atd.knack.com/finance-purchasing#home/)
+2. Click the tab “**Finance & Purchasing**” tab
 3. Select “Manage Purchase Requests” 
 * The purchase requests that have gone through the review/approval process and have been submitted for a Purchasing Review will show up on this table.
 * It is filtered by statuses: “Purchase Review”, “Budget Review”, and “Processing”.
