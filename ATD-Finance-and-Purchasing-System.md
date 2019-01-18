@@ -37,6 +37,9 @@ _Note: A purchase request can only be edited if it has not been submitted or it 
 1. To edit a purchase request, start by viewing the **Purchase Request details** page of the purchase request you wish to edit.
 2. Click the “**Edit Purchase Request**” button to edit the purchase request details.
 3. Complete any changes as needed and click “**Update Purchase Request**” button to save changes.
+
+***
+
 ## MANAGE PURCHASE REQUESTS
 1. Navigate to the “**Home**” page: [https://atd.knack.com/finance-purchasing#home/](https://atd.knack.com/finance-purchasing#home/)
 2. Click the tab “**Finance & Purchasing**” tab
