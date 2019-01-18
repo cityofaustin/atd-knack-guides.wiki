@@ -1,9 +1,9 @@
 # FINANCE ADMINISTRATOR HELP GUIDE
 ## TABLE OF CONTENTS
-# * Account Administration
-# * Edit Purchase Requests
-# * Manage Purchase Requests
-# * Reports
+* Account Administration
+* Edit Purchase Requests
+* Manage Purchase Requests
+* Reports
 
 ***
 
