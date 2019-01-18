@@ -34,58 +34,60 @@ _To edit an existing user in the system_
 
 ## EDIT A PURCHASE REQUEST
 _Note: A purchase request can only be edited if it has not been submitted or it has been returned. Financial administrators have privileges to edit a purchase request at any time._
-1. To edit a purchase request, start by viewing the Purchase Request details page of the purchase request you wish to edit.
+1. To edit a purchase request, start by viewing the **Purchase Request details** page of the purchase request you wish to edit.
 2. Click the “**Edit Purchase Request**” button to edit the purchase request details.
 3. Complete any changes as needed and click “**Update Purchase Request**” button to save changes.
 ## MANAGE PURCHASE REQUESTS
 1. Navigate to the “**Home**” page: [https://atd.knack.com/finance-purchasing#home/](https://atd.knack.com/finance-purchasing#home/)
 2. Click the tab “**Finance & Purchasing**” tab
-3. Select “Manage Purchase Requests” 
+3. Select “**Manage Purchase Requests**” 
 * The purchase requests that have gone through the review/approval process and have been submitted for a Purchasing Review will show up on this table.
-* It is filtered by statuses: “Purchase Review”, “Budget Review”, and “Processing”.
-4. To view details of a purchase request, click on the “Details” icon in the left-most column of the table.
+* It is filtered by statuses: “**Purchase Review**”, “**Budget Review**”, and “**Processing**”.
+4. To view details of a purchase request, click on the “**Details**” icon in the left-most column of the table.
 5. Each Status has the following decisions available:
-* Purchase Review Decision: Select the decision that is appropriate and click “Submit”
-_“Approved” – Goes to “Budget Review” status_
-_“Returned to Requester” – email notification back to requester_
-_“Assign to Reviewer”– email notification reviewer/approver_
-_“Reject”– email notification back to requester_
-* Budget Review Decision: Select the decision that is appropriate and click “Submit”
-_“Approved” – Goes to “Process | Purchasing” status._
-_“Returned to Purchase Review” – email notification back to Purchase Review_
-_“Reject” – email notification back to requester_
-* Process Purchase Request Decision: Select the decision that is appropriate and click “Submit”
-_“Re-Assign” – email notification reviewer/approver_
-_“Processing Complete” – Purchase Request goes to “Pending Invoice” status._
+* **Purchase Review Decision**: Select the decision that is appropriate and click “Submit”
+* _“Approved” – Goes to “Budget Review” status_
+* _“Returned to Requester” – email notification back to requester_
+* _“Assign to Reviewer”– email notification reviewer/approver_
+* _“Reject”– email notification back to requester_
+* **Budget Review Decision**: Select the decision that is appropriate and click “Submit”
+* _“Approved” – Goes to “Process | Purchasing” status._
+* _“Returned to Purchase Review” – email notification back to Purchase Review_
+* _“Reject” – email notification back to requester_
+* **Process Purchase Request Decision**: Select the decision that is appropriate and click “Submit”
+* _“Re-Assign” – email notification reviewer/approver_
+* _“Processing Complete” – Purchase Request goes to “Pending Invoice” status._
 6. Each Status has a “Purchasing Comments” field available: Enter a comment if applicable
 
+***
+
 ## ADDING INVOICE
-1. Navigate to the “Home” page: https://atd.knack.com/finance-purchasing#home/
-2. Click the tab “Finance & Purchasing” tab
-3. Select “Accounts Payable” 
+1. Navigate to the “**Home**” page: [https://atd.knack.com/finance-purchasing#home/](https://atd.knack.com/finance-purchasing#home/)
+2. Click the tab “**Finance & Purchasing**” tab
+3. Select “**Accounts Payable**” 
 
 ***
 
 ## ACCOUNTS PAYABLE
-1. Navigate to the “Home” page: https://atd.knack.com/finance-purchasing#home/
-2. Click the tab “Finance & Purchasing” tab
-3. Select “Accounts Payable” 
+1. Navigate to the “**Home**” page: [https://atd.knack.com/finance-purchasing#home/](https://atd.knack.com/finance-purchasing#home/)
+2. Click the tab “**Finance & Purchasing**” tab
+3. Select “**Accounts Payable**” 
 * The purchase requests that have gone through the purchase and budget review and have been processed will show up on this table. 
-* It is filtered by statuses: “Pending Invoice”, “Processing| Accounts Payable”.
+* It is filtered by statuses: “**_Pending Invoice_**”, “**_Processing| Accounts Payable_**”.
 4. To view details of a purchase request, click on the “Details” icon in the left-most column of the table.
-5. Scroll to “Invoice” section 
-6. Click “+ Add Invoice” button
+5. Scroll to “**Invoice**” section 
+6. Click “**+ Add Invoice**” button
 * Date Received
 * Invoice ID | Required.
 * Invoice Description
 * Final Payment: Yes or No 
 _Partial Shipment/Payment: _
-* Select “No” for Final Payment field  
+* Select “**No**” for Final Payment field  
 _Full Shipment/Payment: _
-* Select “Yes” for Final Payment field 
+* Select “**Yes**” for Final Payment field 
 7. Under “Item Description” you will see the related “Items” from the  “Items” table
 8. Select an item and add “Amount Due”
-9. Click “Submit to Account Payable” – Goes to “Processing | Accounts Payable” status
+9. Click “Submit to Account Payable” – Goes to “**_Processing | Accounts Payable_**” status
 
 ***
 
