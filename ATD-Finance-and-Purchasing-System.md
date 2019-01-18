@@ -18,8 +18,8 @@ _To create a new user for the system_
 * Email: email address
 * Division: Select from the ATD divisions listed
 * User Roles: 
-_Admin: Financial staff administrators for purchase request system_
-_User: Can submit & approve purchase requests_
+* _Admin: Financial staff administrators for purchase request system_
+* _User: Can submit & approve purchase requests_
 * Approver: “Yes” or “No”
 2. Click “Submit”
 To edit an existing user in the system
