@@ -8,18 +8,19 @@
 ***
 
 ## ACCOUNT ADMINISTRATION
-1. Once on the “Home” page: https://atd.knack.com/finance-purchasing#home/
-2. Click the tab “Finance & Purchasing” tab
-3. Select “Account Administration” 
+1. Once on the “**Home**” page: [https://atd.knack.com/finance-purchasing#home/](https://atd.knack.com/finance-purchasing#home/)
+2. Click the tab “**Finance & Purchasing**” tab
+3. Select “**Account Administration**” 
 
 _To create a new user for the system_
-1. Click “Create New Account” button
+1. Click “**Create New Account**” button
 * Name: Enter First and Last Name.
 * Email: email address
 * Division: Select from the ATD divisions listed
 * User Roles: 
-* _Admin: Financial staff administrators for purchase request system_
-* _User: Can submit & approve purchase requests_
+ _Admin: Financial staff administrators for purchase request system_
+
+ _User: Can submit & approve purchase requests_
 * Approver: “Yes” or “No”
 2. Click “Submit”
 To edit an existing user in the system
