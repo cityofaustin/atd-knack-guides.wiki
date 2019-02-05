@@ -22,5 +22,13 @@ The overall workflow is:
 4. A finance staff member reviews the purchase request for accuracy, then submits it on for a Budget Review.
 5. A finance manager reviews the request and confirms there is allocated budget to purchase the item(s), the manager approves the request and has finance staff process the request for purchase. 
  
+Each purchase request may have one of these request statuses:
+STATUS and DESCRIPTION
+* NOT SUBMITTED - The purchase request has been created by not submitted. 
+* WAITING FOR APPROVAL - The purchase request has been submitted for approval review.
+* RETURNED - When the approver has returned the purchase request to the requester for modifications.
+* REJECTED - When the approver has rejected the purchase request, the request is no longer active.
+* APPROVED - When the request has been reviewed by and approved by the supervisor, division manager, and     finance staff.
+* COMPLETED - The request has been processed through finance and has been purchased.
+* CANCELLED - The purchase request is no longer required and is cancelled.
  
-
