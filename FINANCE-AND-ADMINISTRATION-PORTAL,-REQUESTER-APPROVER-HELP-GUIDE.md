@@ -73,14 +73,55 @@ _REQUEST INFORMATION_
   * Traffic Signals & Control | TP2
   * Transportation Division | PW
   * Other | See "Notes to Purchasing"
-
-
+###
 * **Description:** a short description of the item(s) you want to purchase. REQUIRED 
 * **Business Justification:** The business reason why you need the item(s). REQUIRED
 * **Needed by Date:** Date which item needs to be purchased by.
 * **Contract Agreement:** If applicable, choose the contract agreement for the purchase.
 * **Vendor Contact Information:** If applicable, the vendor that purchasing needs to contact.
 * **Notes to Purchasing:** If applicable, other related information about the purchase.
+
+5.  Click the **“Start Purchase Request”** button to create the rest of the form.
+*  You will be redirected to the Purchase Request details page and there will be a several sections to enter items, attachments, approvers and to submit.
+
+6.  Items. From the Purchase Request details page, click the **“Add Item Row”** and fill out the form:
+Note: A purchase request must contain at least one item record before submitting for approval. REQUIRED
+* Part #: if item has a specific part number for reference. 
+* Commodity: An industry code describing the requested item(s). Inventory items are also list in this field.
+* Inventory? : if an inventory commodity code is selected, this field will populate with a “Yes”
+* Item Description: A short description of the item.
+* Quantity: The amount of items to be purchased. 
+* Unit of Measure: The units the item(s) come in (Each, Lbs, Feet, Other).
+* Fund: The funding code that will be used to his purchase the item(s).
+* Department: By default it will be 2400 which represents Austin Transportation.
+* Object: The object code to categorize the item(s).
+* Unit: The financial unit code that will be used to purchase the item(s). 
+* Unit Cost: The monetary cost of a single unit.
+* Line Total: The total amount of the purchase request (Quantity x Unit Cost = Line Total)
+
+7. Attachments. From the Purchase Request details page, fill out the form:
+* **Attachment Description:** A description of the attachment. 
+* **File:** The file to be uploaded. Click 'Browse' to locate the file. 
+* **Add Attachment button:** Click to submit the attachment to see it added to the attachment table. 
+
+8. Reviews. At the top left of the Purchase Request details page. REQUIRED
+* User goes to the top of the page and clicks **“Assign Reviewer/Approver”**.
+* Select person’s name from the drop down selection, or start typing name.
+* Click **“Assign Reviewer/Approver and Submit for approval”**
+
+### EDIT A PURCHASE REQUEST
+Note: A purchase request can only be edited if it has **“Not Submitted”** or **“Returned”** status. Financial administrators have privileges to edit a purchase requests at any time.
+1. To edit a purchase request, start by viewing the **Purchase Request details** page of the purchase request you wish to edit.
+2. Click the **“Edit Purchase Request”** button to edit the purchase request details.
+3. Complete any changes as needed and click **“Update Purchase Request”** button to save changes.
+
+### CANCEL A PURCHASE REQUEST
+Note: A purchase request cannot be cancelled if it is in a **“Rejected”**, **“Cancelled”** or **“Closed”** status.
+1. To cancel a purchase request, start by viewing the Purchase Request details page of the purchase request you wish to cancel.
+2. Click the “Cancel Request” button to cancel the purchase request
+
+ 
+ 
 
 
          
