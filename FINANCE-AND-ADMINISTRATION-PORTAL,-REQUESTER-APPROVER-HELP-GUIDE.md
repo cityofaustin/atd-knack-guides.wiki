@@ -31,4 +31,59 @@ STATUS and DESCRIPTION
 * APPROVED - When the request has been reviewed by and approved by the supervisor, division manager, and     finance staff.
 * COMPLETED - The request has been processed through finance and has been purchased.
 * CANCELLED - The purchase request is no longer required and is cancelled.
+
+### Find a Purchase Request
+1.	From the “Home” page: https://atd.knack.com/finance-purchasing#home/
+2.	You can view all your purchase requests you have created by clicking under “Purchase Requests” tab
+3.	Select “All Purchase Requests” page: https://atd.knack.com/finance-purchasing#purchase-requests/
+4.	This page shows all purchase requests regardless of status entered into the system
+
+### CREATE A NEW PURCHASE REQUEST
+1.	From the “Home” page: https://atd.knack.com/finance-purchasing#home/
+2.	You can create a new purchase request by clicking under “Purchase Requests” tab
+3.	Selecting “New Purchase Request” 
+4.	Fill in the Purchase Request details portion of the form: 
+
+_REQUEST INFORMATION_
+**Purchase Type**: How item(s) will be purchased
+* GAX: General Accounting Expenditure
+* DO: Delivery Order
+* PO: Purchase Order
+* CT: Central Transaction
+* RQM: Request for Agreement
+* Pro Card 
+
+**Office Location Code:** Financial code relating to office location 
+  *   ATDWHSE
+  * Active Transportation | TP39
+  * ATD-Markings Section | TP13
+  * COA-Meter Shop | TP32
+  * COA Transportation/Barton Oaks | TPB (NEW!)
+  * COA Transportation/Toomey | TPT (NEW!)
+  * COA Transportation/8700 Cameron | TP87 (NEW!)
+  * COA Transportation/8900 | TP89 (NEW!)
+  * Office of Directors | TP35
+  * Parking Enforcement | TPS
+  * Planning | TP38
+  * Right of Way Management (ROW) | TP26
+  * Signs & Markings | TP28
+  * St. Johns | TP34
+  * Traffic Engineering | TP14
+  * Traffic Engineering 2nd Floor | TP36
+  * Traffic Signals & Control | TP2
+  * Transportation Division | PW
+  * Other | See "Notes to Purchasing"
+
+* **Description:** a short description of the item(s) you want to purchase. REQUIRED 
+* **Business Justification:** The business reason why you need the item(s). REQUIRED
+* **Needed by Date:** Date which item needs to be purchased by.
+* **Contract Agreement:** If applicable, choose the contract agreement for the purchase.
+* **Vendor Contact Information:** If applicable, the vendor that purchasing needs to contact.
+* **Notes to Purchasing:** If applicable, other related information about the purchase.
+
+
+         
+
+
+
  
