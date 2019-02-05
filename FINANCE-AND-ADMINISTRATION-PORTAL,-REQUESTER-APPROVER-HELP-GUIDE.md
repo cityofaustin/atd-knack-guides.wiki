@@ -118,7 +118,14 @@ Note: A purchase request can only be edited if it has **“Not Submitted”** or
 ### CANCEL A PURCHASE REQUEST
 Note: A purchase request cannot be cancelled if it is in a **“Rejected”**, **“Cancelled”** or **“Closed”** status.
 1. To cancel a purchase request, start by viewing the Purchase Request details page of the purchase request you wish to cancel.
-2. Click the “Cancel Request” button to cancel the purchase request
+2. Click the “Cancel Request” button to cancel the purchase request.
+
+### WITHDRAW A PURCHASE REQUEST
+1. Purchase request must be in **“Waiting for Approval”** status to be withdrawn.
+2. Start by viewing the **Purchase Request details** page of the purchase request you wish to withdraw.
+3. Click the **“Withdraw Request”** button to cancel the purchase request.
+
+
 
  
  
