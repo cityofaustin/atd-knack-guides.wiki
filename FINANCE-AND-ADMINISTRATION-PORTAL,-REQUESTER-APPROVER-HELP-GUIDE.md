@@ -131,6 +131,21 @@ Note: A purchase request cannot be cancelled if it is in a **“Rejected”**, *
 3. Selecting **“My Purchase Requests”**: [My Purchase Requests ](https://atd.knack.com/finance-purchasing/#my-purchase-requests/)
 4. To view details of a purchase request, click on the **“Details”** icon in the left-most column of the table.
 
+### ADVANCED SEARCH: FIND SPECIFIC DETAILS ABOUT A PURCHASE REQUEST
+1. From the **“Home”** page: [Finance Purchasing Home](https://atd.knack.com/finance-purchasing#home/)
+2. You can view all your purchase requests you have created by clicking under **“Purchase Requests”** tab 
+3. Selecting **“Advanced Search”**: [Advance Search](https://atd.knack.com/finance-purchasing/#search-purchase-requests/)
+4. You can search for your purchase requests based on fields available in the search:
+* **Keyword Search:** various key words in the purchase request
+* **ID:** Purchase Request ID
+* **Description:** Advanced Search options
+* **Item Description:** Advanced Search options
+* **Part#:** Advanced Search options
+* **Request Status:** The status of the purchase request
+* **Requester:** Select one requester or multiple
+* **Division:** Advanced Search options (see helpful keyword guide on the page)
+* **Submitted Date/From Date:** If searching for a date range, enter "is after" and [date].
+* **To Date:** If searching for a date range, enter "is after" and [date].
 
 
  
