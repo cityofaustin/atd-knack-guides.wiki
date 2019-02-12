@@ -125,6 +125,12 @@ Note: A purchase request cannot be cancelled if it is in a **“Rejected”**, *
 2. Start by viewing the **Purchase Request details** page of the purchase request you wish to withdraw.
 3. Click the **“Withdraw Request”** button to cancel the purchase request.
 
+### MY PURCHASE REQUESTS
+1. From the **“Home”** page: [Finance Purchasing Home](https://atd.knack.com/finance-purchasing#home/)
+2. You can view all your purchase requests you have created by clicking under **“Purchase Requests”** tab 
+3. Selecting **“My Purchase Requests”**: [My Purchase Requests ](https://atd.knack.com/finance-purchasing/#my-purchase-requests/)
+4. To view details of a purchase request, click on the **“Details”** icon in the left-most column of the table.
+
 
 
  
