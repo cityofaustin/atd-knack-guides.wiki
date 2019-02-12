@@ -147,7 +147,8 @@ Note: A purchase request cannot be cancelled if it is in a **“Rejected”**, *
 * **Submitted Date/From Date:** If searching for a date range, enter "is after" and [date].
 * **To Date:** If searching for a date range, enter "is after" and [date].
 
-
+5. Then click **“Search”**
+6. Search results will come up in a table and to view details of a purchase request, click on the **“Details”** icon in the left-most column of the table.
  
  
 
