@@ -150,7 +150,14 @@ Note: A purchase request cannot be cancelled if it is in a **“Rejected”**, *
 5. Then click **“Search”**
 6. Search results will come up in a table and to view details of a purchase request, click on the **“Details”** icon in the left-most column of the table.
  
- 
+### REVIEW/APPROVE PURCHASE REQUESTS 
+1. From the **“Home”** page: [Finance Purchasing Home](https://atd.knack.com/finance-purchasing#home/)
+2. You can view all the purchase requests you have been assigned to review/approve by clicking under **“Purchase Requests”** tab
+3. Selecting **“Review Purchase Requests”**
+The top portion **“Waiting for Your Review”** contains the purchase requests that require review or approval
+The bottom portion **“Previously Reviewed”** is a list of all the purchase requests that have been approved by you.
+4. To review/approve the purchase request, click on the **“Review”** icon in the left-most column of the table.
+5. The **“Review Purchase Request details page”**, opens up and is a short form to fill:
 
 
          
