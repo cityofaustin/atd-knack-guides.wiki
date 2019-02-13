@@ -36,7 +36,7 @@ Link to street segment map - to get reference segment ID number
 * **Primary St Block #:**
 * **Primary Street:**
 * **Cross Street Block #:**
-* **Cross Street: **
+* **Cross Street:**
 
 ## When **SECTION OF ROAD** is chosen these fields are needed
 * **Primary St Block #:**
