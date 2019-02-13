@@ -59,7 +59,7 @@ This is where reference attachments can be added and also the count reports from
 ## Submit
 Click **Submit** button to turn in request
 
-# Search Requests
+# Search Requests page
 Page where requester can find requests based of various fields
 * **Keyword Search**
 * **ID**
@@ -72,15 +72,15 @@ Page where requester can find requests based of various fields
 * **To Date**
 * **From Date**
 
-# Request Status
+# Request Status page
 Page where requests are filtered by Request Status: 
 * **Unscheduled**
 * **Scheduled**
 * **Completed**
 * **All Requests**
 
-# Reporting
+# Reporting page
 Page where Data Collection staff can query requests to get reporting measures
 
-# Traffic Count Request Workload
+# Traffic Count Request Workload page
 Page that shows "Scheduled" requests on a calendar view
