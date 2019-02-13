@@ -22,5 +22,5 @@ The overall workflow is:
 4.	ATD Employees can return equipment thus changing the status back to ‘Available’  
 
 Each piece of equipment will have an associated status:
-![](C:\Users\OlsonG\Documents\Under Clary\Knack\Knack Technician Equipment\Help Guide & Images)
+![Test](C:\Users\OlsonG\Documents\Under Clary\Knack\Knack Technician Equipment\Help Guide & Images)
 
