@@ -27,7 +27,7 @@ Form **"New Request | Traffic Counts & Data Collection"** will open
 ## Location Information section
 Link to street segment map - to get reference segment ID number
 * **Location Type:** Intersection, Section of Road, Specific Location
-* **Engineer Work Area: **NORTH, CENTRAL, SOUTH
+* **Engineer Work Area:** NORTH, CENTRAL, SOUTH
 * **Direction of Travel:** Northbound, Southbound, Eastbound, Westbound, All Directions
 * **Segment ID:** ID provided in the street segment map
 * **Location Details:** describing in detail location (ex. 150 feet from intersection)
