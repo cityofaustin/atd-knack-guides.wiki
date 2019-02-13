@@ -29,7 +29,7 @@ Link to street segment map - to get reference segment ID number
 * **Location Type:** Intersection, Section of Road, Specific Location
 * **Engineer Work Area: **NORTH, CENTRAL, SOUTH
 * **Direction of Travel:** Northbound, Southbound, Eastbound, Westbound, All Directions
-* **Segment ID: **ID provided in the street segment map
+* **Segment ID:** ID provided in the street segment map
 * **Location Details:** describing in detail location (ex. 150 feet from intersection)
 
 ## When **INTERSECTION** is chosen these fields are needed
@@ -42,16 +42,44 @@ Link to street segment map - to get reference segment ID number
 * **Primary St Block #:**
 * **Primary Street:**
 * **From Street Block #:**
-* **From Street: **
-* **To Street Block#: **
-* **To Street: **
+* **From Street:**
+* **To Street Block#:**
+* **To Street:**
 
 ## When **SPECIFIC LOCATION** is chosen these fields are needed
 * **Primary St Block #:**
 * **Primary Street:**
 
-## Comments: One field, so multiple comments will appear in this field. 
+## Comments
+One field, so multiple comments will appear in this field. 
 
-## Attachment: this is where reference attachments can be added and also the count reports from the Data Collection team.
+## Attachment
+This is where reference attachments can be added and also the count reports from the Data Collection team.
 
 Click **Submit** button
+
+# Search Requests
+Page where requester can find requests based of various fields
+* **Keyword Search**
+* **ID**
+* **Work Type**
+* **Reference Number**
+* **Status
+* **Assigned To**
+* **Requested By**
+* **Division**
+* **To Date**
+* **From Date**
+
+# Request Status
+Page where requests are filtered by Request Status: 
+* **Unscheduled**
+* **Scheduled**
+* **Completed**
+* **All Requests**
+
+# Reporting
+Page where Data Collection staff can query requests to get reporting measures
+
+# Traffic Count Request Workload
+Page that shows "Scheduled" requests on a calendar view
