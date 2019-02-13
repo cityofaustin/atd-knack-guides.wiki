@@ -1,4 +1,5 @@
 #Navigating to Traffic Counts & Data Collection Request page
+
 From Data Track Home page: [http://transportation.austintexas.io/data-tracker/#home/](http://transportation.austintexas.io/data-tracker/#home/)
 Click under **"Programs"**
 Click **"Traffic Count & Data Collection Requests"** button
@@ -23,7 +24,7 @@ Form **"New Request | Traffic Counts & Data Collection"** will open
 **Internal Request?:** Yes, No
 **Special Instructions**
 
-##Location Information
+## Location Information
 Link to street segment map - to get reference segment ID number
 **Location Type:** Intersection, Section of Road, Specific Location
 **Engineer Work Area: **NORTH, CENTRAL, SOUTH
@@ -31,13 +32,13 @@ Link to street segment map - to get reference segment ID number
 **Segment ID: **ID provided in the street segment map
 **Location Details:** describing in detail location (ex. 150 feet from intersection)
 
-##When **INTERSECTION** is chosen these fields are needed
+## When **INTERSECTION** is chosen these fields are needed
 **Primary St Block #:**
 **Primary Street:**
 **Cross Street Block #:**
 **Cross Street: **
 
-##When **SECTION OF ROAD** is chosen these fields are needed
+## When **SECTION OF ROAD** is chosen these fields are needed
 **Primary St Block #:**
 **Primary Street:**
 **From Street Block #:**
@@ -45,12 +46,12 @@ Link to street segment map - to get reference segment ID number
 **To Street Block#: **
 **To Street: **
 
-##When **SPECIFIC LOCATION** is chosen these fields are needed
+## When **SPECIFIC LOCATION** is chosen these fields are needed
 **Primary St Block #:**
 **Primary Street:**
 
-##Comments: One field, so multiple comments will appear in this field. 
+## Comments: One field, so multiple comments will appear in this field. 
 
-##Attachment: this is where reference attachments can be added and also the count reports from the Data Collection team.
+## Attachment: this is where reference attachments can be added and also the count reports from the Data Collection team.
 
 Click **Submit** button
