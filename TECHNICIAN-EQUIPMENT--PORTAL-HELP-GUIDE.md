@@ -22,5 +22,5 @@ The overall workflow is:
 4.	ATD Employees can return equipment thus changing the status back to ‘Available’  
 
 Each piece of equipment will have an associated status:
-![Test](C:\Users\OlsonG\Documents\Status.PNG)
+![](https://C:\Users\OlsonG\Documents\Status.PNG)
 
