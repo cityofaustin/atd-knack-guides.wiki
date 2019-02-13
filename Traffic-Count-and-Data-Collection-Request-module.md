@@ -84,3 +84,5 @@ Page where Data Collection staff can query requests to get reporting measures
 
 # Traffic Count Request Workload page
 Page that shows "Scheduled" requests on a calendar view
+
+![test](https://raw.githubusercontent.com/cityofaustin/transportation-knack-guides/master/images/add_specification.pnghttps://raw.githubusercontent.com/cityofaustin/transportation-knack-guides/master/images/add_specification.png)
