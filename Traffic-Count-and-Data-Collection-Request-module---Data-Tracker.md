@@ -20,35 +20,35 @@ Form **"New Request | Traffic Counts & Data Collection"** will open
 * TMC | Turning Movement Count
 * VIDEO | Video
 * VOL | Volume
-**Reference Number (CSR/CAF/Other):** 
-**Internal Request?:** Yes, No
-**Special Instructions**
+* **Reference Number (CSR/CAF/Other):** 
+* **Internal Request?:** Yes, No
+* **Special Instructions**
 
 ## Location Information
 Link to street segment map - to get reference segment ID number
-**Location Type:** Intersection, Section of Road, Specific Location
-**Engineer Work Area: **NORTH, CENTRAL, SOUTH
-**Direction of Travel:** Northbound, Southbound, Eastbound, Westbound, All Directions
-**Segment ID: **ID provided in the street segment map
-**Location Details:** describing in detail location (ex. 150 feet from intersection)
+* **Location Type:** Intersection, Section of Road, Specific Location
+* **Engineer Work Area: **NORTH, CENTRAL, SOUTH
+* **Direction of Travel:** Northbound, Southbound, Eastbound, Westbound, All Directions
+* **Segment ID: **ID provided in the street segment map
+* **Location Details:** describing in detail location (ex. 150 feet from intersection)
 
 ## When **INTERSECTION** is chosen these fields are needed
-**Primary St Block #:**
-**Primary Street:**
-**Cross Street Block #:**
-**Cross Street: **
+* **Primary St Block #:**
+* **Primary Street:**
+* **Cross Street Block #:**
+* **Cross Street: **
 
 ## When **SECTION OF ROAD** is chosen these fields are needed
-**Primary St Block #:**
-**Primary Street:**
-**From Street Block #:**
-**From Street: **
-**To Street Block#: **
-**To Street: **
+* **Primary St Block #:**
+* **Primary Street:**
+* **From Street Block #:**
+* **From Street: **
+* **To Street Block#: **
+* **To Street: **
 
 ## When **SPECIFIC LOCATION** is chosen these fields are needed
-**Primary St Block #:**
-**Primary Street:**
+* **Primary St Block #:**
+* **Primary Street:**
 
 ## Comments: One field, so multiple comments will appear in this field. 
 
