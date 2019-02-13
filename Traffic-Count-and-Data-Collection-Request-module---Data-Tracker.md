@@ -8,7 +8,7 @@ Click **"Traffic Count & Data Collection Requests"** button
 Click "**+ New Traffic Count Request**" button
 Form **"New Request | Traffic Counts & Data Collection"** will open
 
-## Request Information
+## Request Information section
 **Work Type:**
 * BBANK | Ball Bank
 * BIKE | Bicycle Count
@@ -24,7 +24,7 @@ Form **"New Request | Traffic Counts & Data Collection"** will open
 * **Internal Request?:** Yes, No
 * **Special Instructions**
 
-## Location Information
+## Location Information section
 Link to street segment map - to get reference segment ID number
 * **Location Type:** Intersection, Section of Road, Specific Location
 * **Engineer Work Area: **NORTH, CENTRAL, SOUTH
@@ -50,10 +50,10 @@ Link to street segment map - to get reference segment ID number
 * **Primary St Block #:**
 * **Primary Street:**
 
-## Comments
+## Comments section
 One field, so multiple comments will appear in this field. 
 
-## Attachment
+## Attachment section
 This is where reference attachments can be added and also the count reports from the Data Collection team.
 
 ## Submit
