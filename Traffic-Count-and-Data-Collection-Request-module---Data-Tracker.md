@@ -56,7 +56,8 @@ One field, so multiple comments will appear in this field.
 ## Attachment
 This is where reference attachments can be added and also the count reports from the Data Collection team.
 
-Click **Submit** button
+## Submit
+Click **Submit** button to turn in request
 
 # Search Requests
 Page where requester can find requests based of various fields
