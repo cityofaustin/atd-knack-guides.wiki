@@ -16,7 +16,7 @@
 The Technician Equipment Tracker (TET) Portal was created for the sole purpose of tracking all hardware (hw), software (sw), hw/sw purchases and on occasion, electronic and technology equipment peripherals, purchased/used or owned by Austin Transportation Department
 
 The overall workflow is:
- 
+1.  A DATMS SPOC or Product Owner creates a new equipment item. 
 2.	The new equipment can be assigned a status of, Issued, Available, or Decommissioned.  
 3.	The equipment can then be issued out to an ATD employee.
 4.	ATD Employees can return equipment thus changing the status back to ‘Available’  
