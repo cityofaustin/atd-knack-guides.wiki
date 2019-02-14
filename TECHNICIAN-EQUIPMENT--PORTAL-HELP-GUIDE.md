@@ -17,7 +17,6 @@ The Technician Equipment Tracker (TET) Portal was created for the sole purpose o
 
 The overall workflow is:
  
-1.      A 
 2.	The new equipment can be assigned a status of, Issued, Available, or Decommissioned.  
 3.	The equipment can then be issued out to an ATD employee.
 4.	ATD Employees can return equipment thus changing the status back to ‘Available’  
