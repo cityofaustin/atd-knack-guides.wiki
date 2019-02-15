@@ -36,7 +36,7 @@ Tech Equipment Home:
 ![](https://user-images.githubusercontent.com/44649486/52737679-913dfc00-2f92-11e9-824f-67f2a598ec26.PNG)
 
 ADD NEW EQUIPMENT### 
-1.	From the TET home page, select **‘Add Equipment’** 
+1.	From the TE home page, select **‘Add Equipment’** 
 2.	Enter information needed to successfully track and manage the new equipment
 3.	Select **‘Submit’**
 ![](https://user-images.githubusercontent.com/44649486/52737679-913dfc00-2f92-11e9-824f-67f2a598ec26.PNG)
@@ -49,3 +49,4 @@ Note: Equipment can only be edited by selected users or groups.
 2.	Edit pertinent Information
 3.	Select **“Submit”**
 
+![](https://user-images.githubusercontent.com/44649486/52737686-913dfc00-2f92-11e9-9416-615d8f47b60d.PNG)
