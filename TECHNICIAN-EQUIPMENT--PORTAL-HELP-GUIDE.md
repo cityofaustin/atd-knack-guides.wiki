@@ -24,3 +24,8 @@ The overall workflow is:
 Each piece of equipment will have an associated status:
 ![](https://user-images.githubusercontent.com/44649486/52737681-913dfc00-2f92-11e9-93db-3d94f79016d8.PNG)
 
+### ACCESS THE PORTAL 
+1.	From the **“Home”** page: [https://atd.knack.com/dts#](https://atd.knack.com/dts#), select **‘Technician Equipment Tracker’** button at the bottom of the page. 
+2.	Enter you COA credentials
+3.	The portal home page shows list of logged equipment, search & filter options and **‘Add Equipment’** option. 
+
