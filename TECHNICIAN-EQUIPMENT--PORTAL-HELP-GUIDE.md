@@ -29,3 +29,5 @@ Each piece of equipment will have an associated status:
 2.	Enter you COA credentials
 3.	The portal home page shows list of logged equipment, search & filter options and **‘Add Equipment’** option. 
 
+DTS Home
+![](https://user-images.githubusercontent.com/44649486/52737680-913dfc00-2f92-11e9-8c60-a232987e2de9.PNG)
