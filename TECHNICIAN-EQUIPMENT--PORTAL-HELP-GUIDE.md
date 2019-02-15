@@ -50,3 +50,6 @@ Note: Equipment can only be edited by selected users or groups.
 3.	Select **“Submit”**
 
 ![](https://user-images.githubusercontent.com/44649486/52737686-913dfc00-2f92-11e9-9416-615d8f47b60d.PNG)
+
+Edit Tech Equip Screen:
+![](https://user-images.githubusercontent.com/44649486/52737684-913dfc00-2f92-11e9-96a1-f9ea93892a8d.PNG)
