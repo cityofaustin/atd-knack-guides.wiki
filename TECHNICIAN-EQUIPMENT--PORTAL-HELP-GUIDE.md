@@ -34,3 +34,10 @@ DTS Home:
 
 Tech Equipment Home:
 ![](https://user-images.githubusercontent.com/44649486/52737679-913dfc00-2f92-11e9-824f-67f2a598ec26.PNG)
+
+ADD NEW EQUIPMENT### 
+1.	From the TET home page, select **‘Add Equipment’** 
+2.	Enter information needed to successfully track and manage the new equipment
+3.	Select **‘Submit’**
+![](https://user-images.githubusercontent.com/44649486/52737679-913dfc00-2f92-11e9-824f-67f2a598ec26.PNG)
+
