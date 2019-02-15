@@ -53,3 +53,9 @@ Note: Equipment can only be edited by selected users or groups.
 
 Edit Tech Equip Screen:
 ![](https://user-images.githubusercontent.com/44649486/52737684-913dfc00-2f92-11e9-96a1-f9ea93892a8d.PNG)
+
+ISSUE EQUIPMENT### 
+1. Select the **‘Details’** icon associated with the equipment of issuance 
+![](https://user-images.githubusercontent.com/44649486/52737678-90a56580-2f92-11e9-8c34-cbf3fdbcedde.PNG)
+2. Select the **'Issue'** button
+![](https://user-images.githubusercontent.com/44649486/52737682-913dfc00-2f92-11e9-8902-f8a567a1018e.PNG)
