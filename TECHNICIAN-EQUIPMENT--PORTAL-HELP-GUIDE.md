@@ -35,7 +35,7 @@ DTS Home:
 Tech Equipment Home:
 ![](https://user-images.githubusercontent.com/44649486/52737679-913dfc00-2f92-11e9-824f-67f2a598ec26.PNG)
 
-ADD NEW EQUIPMENT### 
+### ADD NEW EQUIPMENT
 1.	From the TE home page, select **‘Add Equipment’** 
 2.	Enter information needed to successfully track and manage the new equipment
 3.	Select **‘Submit’**
@@ -43,7 +43,7 @@ ADD NEW EQUIPMENT###
 
 ![](https://user-images.githubusercontent.com/44649486/52737684-913dfc00-2f92-11e9-96a1-f9ea93892a8d.PNG)
 
-EDIT EQUIPMENT### 
+### EDIT EQUIPMENT
 Note: Equipment can only be edited by selected users or groups. 
 1.	To edit existing equipment, select the corresponding **‘Edit’** icon on the right side of the screen.
 2.	Edit pertinent Information
@@ -54,7 +54,8 @@ Note: Equipment can only be edited by selected users or groups.
 Edit Tech Equip Screen:
 ![](https://user-images.githubusercontent.com/44649486/52737684-913dfc00-2f92-11e9-96a1-f9ea93892a8d.PNG)
 
-ISSUE EQUIPMENT### 
+### ISSUE EQUIPMENT
+ 
 1. Select the **‘Details’** icon associated with the equipment of issuance 
 ![](https://user-images.githubusercontent.com/44649486/52737678-90a56580-2f92-11e9-8c34-cbf3fdbcedde.PNG)
 2. Select the **'Issue'** button
