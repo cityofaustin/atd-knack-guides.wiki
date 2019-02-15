@@ -43,3 +43,9 @@ ADD NEW EQUIPMENT###
 
 ![](https://user-images.githubusercontent.com/44649486/52737684-913dfc00-2f92-11e9-96a1-f9ea93892a8d.PNG)
 
+EDIT EQUIPMENT### 
+Note: Equipment can only be edited by selected users or groups. 
+1.	To edit existing equipment, select the corresponding **‘Edit’** icon on the right side of the screen.
+2.	Edit pertinent Information
+3.	Select **“Submit”**
+
