@@ -60,3 +60,4 @@ Edit Tech Equip Screen:
 ![](https://user-images.githubusercontent.com/44649486/52737678-90a56580-2f92-11e9-8c34-cbf3fdbcedde.PNG)
 2. Select the **'Issue'** button
 ![](https://user-images.githubusercontent.com/44649486/52737682-913dfc00-2f92-11e9-8902-f8a567a1018e.PNG)
+![](https://user-images.githubusercontent.com/44649486/52879996-5f5d9e80-3126-11e9-9f6e-e7d0c313092e.png)
