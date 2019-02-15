@@ -41,3 +41,5 @@ ADD NEW EQUIPMENT###
 3.	Select **‘Submit’**
 ![](https://user-images.githubusercontent.com/44649486/52737679-913dfc00-2f92-11e9-824f-67f2a598ec26.PNG)
 
+![](https://user-images.githubusercontent.com/44649486/52737684-913dfc00-2f92-11e9-96a1-f9ea93892a8d.PNG)
+
