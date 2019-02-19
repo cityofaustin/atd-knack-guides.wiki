@@ -1,4 +1,4 @@
-![](https://github.com/cityofaustin/transportation-knack-guides/wiki/TECHNICIAN-EQUIPMENT--PORTAL-HELP-GUIDE/C:\usersOlsonG\Documents\Status.PNG)# TECHNICIAN EQUIPMENT PORTAL HELP GUIDE
+#  TECHNICIAN EQUIPMENT PORTAL HELP GUIDE
 ### TABLE OF CONTENTS
 * About Technician Equipment Tracker Portal
 * Access the portal
