@@ -6,11 +6,7 @@
 * Edit existing equipment
 * Issue equipment
 * Return equipment
-* Change status
-* x
-* x
-* x
-* x
+* Advanced Search
 
 ### ABOUT TECHNICIAN EQUIPMENT TRACKER PORTAL
 The Technician Equipment Tracker (TET) Portal was created for the sole purpose of tracking all hardware (hw), software (sw), hw/sw purchases and on occasion, electronic and technology equipment peripherals, purchased/used or owned by Austin Transportation Department
@@ -62,4 +58,14 @@ Edit Tech Equip Screen:
 ![](https://user-images.githubusercontent.com/44649486/52737682-913dfc00-2f92-11e9-8902-f8a567a1018e.PNG)
 3. Enter required information needed and select **'Submit'**
 ![](https://user-images.githubusercontent.com/44649486/52879996-5f5d9e80-3126-11e9-9f6e-e7d0c313092e.png)
+
+### RETURN EQUIPMENT
+1. Select the **‘Details’** icon associated with the equipment of issuance
+2. Select the **'Issue'** button
+3. Select the **Return** button in the **Item Tracking Log** section.
+4. Fill out the appropriate return information
  
+### SEARCH
+The Technician Equipment **SEARCH** feature will search every field throughout the catalog of entries.
+1. Enter the information you want to retrieve in the **SEARCH** field.
+2. Scroll through results to find the the needed record. 
