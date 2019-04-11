@@ -2,7 +2,7 @@
 REQUESTER/APPROVER HELP GUIDE
 
 ### Table of Contents:
-* About Purchase Requests
+* [About Purchase Requests](#about-purchase-requests)
 * Find a Purchase Request
 * Create a Purchase Request
 * Edit a Purchase Request
