@@ -16,6 +16,7 @@ In Banner Edit Form
 Click **Submit**
 
 On Banner details page
+
 11. Click **Add Attachment** at the top
 12. Click **Browse** and find the permit (generated in AMANDA) in the folder you save it in.
 13. Under **Type**, select **Permit**
