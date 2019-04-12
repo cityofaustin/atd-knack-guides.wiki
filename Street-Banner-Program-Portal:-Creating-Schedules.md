@@ -27,5 +27,6 @@ _Lamppost Banner reservations get installed on **Tuesdays**_
 * On top right of page, Click **Print** button
 [[https://github.com/cityofaustin/transportation-knack-guides/blob/master/images/print_button.png]]
 * A print preview page will appear allowing you to choose how to print the schedule
+
 _Below is an example of a Lamppost Banner Schedule_
 [[https://github.com/cityofaustin/transportation-knack-guides/blob/master/images/banner_schedule.png]]
