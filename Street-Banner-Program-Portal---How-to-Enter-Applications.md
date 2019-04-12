@@ -23,6 +23,7 @@
 * **Number of Banners**: This get auto-calculated by the number of banner locations entered
 
 ###Payment Information - LAMPPOST BANNERS
+
 Select **Calculation Type**
 * **Auto-Calculation**: Will calculate **Number of Poles and Number of Weeks** (using default prices $100 first week, $200 second week)
 * **Manual**: Can enter the amount per pole (will calculate **Number of Poles and **Multiplier**, ex. $150)
