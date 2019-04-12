@@ -20,7 +20,7 @@
 * **Event Name**: Name of Event
 * **Installation Date**: Date of banner install
 * **Removal Date**: Date of banner removal
-* **Number of Banners**: This get auto-calculated by the number of banner locations entered
+* **Number of Banners**: _This get auto-calculated by the number of banner locations entered_
 
 ### Payment Information - LAMPPOST BANNERS
 Select **Calculation Type**
