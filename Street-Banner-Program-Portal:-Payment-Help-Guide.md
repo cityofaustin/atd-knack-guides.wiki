@@ -2,6 +2,7 @@
 
 1. Once on the Home page: https://atd.knack.com/street-banners#home/
 2. Click on the **Lamppost** or **Over-the-Street** tab to start
+[[https://github.com/cityofaustin/transportation-knack-guides/blob/master/images/click_reservations_button.jpg]]
 3. Select **Lamppost | Reservations** or **Over-the-Street | Reservations**
 4. Click the **Event** field, it is a link to the Banner Reservation details page
 5. Click **Edit LPB Reservation** or **Edit OTS Reservation**
