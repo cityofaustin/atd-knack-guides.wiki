@@ -59,12 +59,16 @@ Select **Calculation Type**
 
 Click **Submit** button
 
+***
+
 Page will bring you to the **Lamppost Banner Details** page
 Review application entered
 Able to:
 * **Edit LPB Reservation**
 * **Add Comment**
 * **Add Attachment**
+
+***
 
 ### Adding Banner Locations - LAMPPOST BANNERS
 1. Go to **Lamppost Banner Location(s)** section
