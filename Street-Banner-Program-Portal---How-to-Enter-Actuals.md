@@ -21,11 +21,13 @@ _You do not have to create a separate record for each technician. All technician
 * **Date Worked**: Enter date worked on work site
 
 ### Entering Specifications
-* **Specification**: select specification from drop down choices of what type of work was done _(One record per specification action)_
+* **Specification**: select specification from drop down choices of what type of work was done 
+_(One record per specification action)_
 * **Quantity**: enter number of actions that took place _(Ex. Trees Trimmed | EACH - 4)_
 
 ### Entering Materials
-* **Item**: select material used from drop down choices of what type of work was done _(One record per material item)_
+* **Item**: select material used from drop down choices of what type of work was done 
+_(One record per material item)_
 * **Quantity**: Enter how much material was used _(Ex. Rope | FEET - 10)_
 
 
