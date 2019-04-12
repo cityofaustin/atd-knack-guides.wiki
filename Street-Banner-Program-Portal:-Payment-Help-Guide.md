@@ -7,9 +7,9 @@
 5. Click **Edit LPB Reservation** or **Edit OTS Reservation**
 
 In Banner Edit Form
-6. Under the **### Payment Information section**
+6. Under the **Payment Information section**
 7. Enter the **Payment Date**
-8. Under the **### Administrative Information** section
+8. Under the **Administrative Information** section
 9. Change **Payment Received** to **Yes** 
 
 Click **Submit**
