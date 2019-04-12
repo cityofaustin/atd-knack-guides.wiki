@@ -65,14 +65,21 @@ Able to:
 * **Add Comment**
 * **Add Attachment**
 
-### Adding Banner Locations
-1. Go to `<i class="fa fa-location></i>`**Lamppost Banner Location(s)** section
+### Adding Banner Locations - LAMPPOST BANNERS
+1. Go to **Lamppost Banner Location(s)** section
 2. Click **+ Add Banner Location**
 * **Districts**: Select the Lamppost District (One district per location record)
 * **Sub districts**: Select all sub districts that apply
 * **Location Comment**: Additional comments that pertain to banner location installation/removal
 * **Location Installation Date**: If date is not the same as "Install Date" of reservation
 * **Location Removal Date**: If date is not the same as "Remove Date" of reservation
+
+### Adding Banner Locations - OVER-THE-STREET BANNERS
+1. Go to **Lamppost Banner Location(s)** section
+2. Click **+ Add Banner Location**
+* **Permit Number**: AMANDA permit number
+* **Location**: Select Over-the-Street banner locations from drop down
+* **Location Comment**: Additional comments that pertain to banner location installation/removal
 
 Click **Submit** button - _Can not edit Banner Location records, can only delete them_
 
