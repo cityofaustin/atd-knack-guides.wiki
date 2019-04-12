@@ -5,14 +5,18 @@
 3. Select **Lamppost | Reservations** or **Over-the-Street | Reservations**
 4. Click the **Event** field, it is a link to the Banner Reservation details page
 5. Click **Edit LPB Reservation** or **Edit OTS Reservation**
-6. Under the **Payment Information section**
+
+In Banner Edit Form
+6. Under the **### Payment Information section**
 7. Enter the **Payment Date**
-8. Under the **Administrative Information** section
+8. Under the **### Administrative Information** section
 9. Change **Payment Received** to **Yes** 
-10. Click **Submit**
+
+Click **Submit**
 
 On Banner details page
 11. Click **Add Attachment** at the top
 12. Click **Browse** and find the permit (generated in AMANDA) in the folder you save it in.
 13. Under **Type**, select **Permit**
-14. Click **Submit**
+
+Click **Submit**
