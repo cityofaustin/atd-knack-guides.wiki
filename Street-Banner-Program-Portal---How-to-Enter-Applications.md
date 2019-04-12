@@ -1,7 +1,7 @@
 # How to Enter Applications
 
 ## Lamppost
-1. Once on the "Home" page: [https://atd.knack.com/street-banners#home/](https://atd.knack.com/street-banners#home/)
+1. Once on the **Home** page: [https://atd.knack.com/street-banners#home/](https://atd.knack.com/street-banners#home/)
 2. Click on the **Lamppost** tab to start
 3. Select **Lamppost | Reservations**
 4. Click **+ Add Lamppost Reservation** button
@@ -13,9 +13,9 @@
 ### Reservation Information
 * **Permit Number**: AMANDA permit number
 * **Event Name**: Name of Event
-* **Installation Date: Date of banner install
-* **Removal Date: Date of banner removal
-* **Number of Banners: The quantity of banners for on the reservation
+* **Installation Date**: Date of banner install
+* **Removal Date**: Date of banner removal
+* **Number of Banners**: The quantity of banners for on the reservation
 
 ###Payment Information
 Select **Calculation Type**
