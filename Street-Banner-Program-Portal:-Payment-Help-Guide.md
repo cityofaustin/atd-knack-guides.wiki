@@ -1,4 +1,4 @@
-# Updating Payment Information in Street Banner Program Portal
+# Updating Payment Information
 
 1. Once on the Home page: https://atd.knack.com/street-banners#home/
 2. Click on the **Lamppost** or **Over-the-Street** tab to start
