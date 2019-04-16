@@ -1,4 +1,4 @@
-# How to Creating Schedules 
+# How to Create Banner Schedules 
 
 1. Once on the **Home** page: [https://atd.knack.com/street-banners#home/](https://atd.knack.com/street-banners#home/)
 2. Click on the **Technician** tab to start
