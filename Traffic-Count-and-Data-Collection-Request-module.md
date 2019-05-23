@@ -1,4 +1,4 @@
-#Navigating to Traffic Counts & Data Collection Request page
+# Navigating to Traffic Counts & Data Collection Request page
 
 From Data Track Home page: [http://transportation.austintexas.io/data-tracker/#home/](http://transportation.austintexas.io/data-tracker/#home/)
 Click under **"Programs"**
